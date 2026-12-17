@@ -82,6 +82,4 @@ Plain HTML, CSS and JavaScript in one file. Web Audio API (`AudioBufferSourceNod
 
 LinkedIn: [linkedin.com/in/chamika-nimsara](https://www.linkedin.com/in/chamika-nimsara/)
 
-## License
 
-Add a license of your choice before publishing (for example MIT) and put its text in a `LICENSE` file.
